@@ -1,0 +1,4 @@
+{
+  "resources": [{"id": "r1", "capacity": 1}, {"id": "r2", "capacity": 1}],
+  "requests": [{"id": "a", "options": ["r1", "r2"]}, {"id": "b", "options": ["r1"]}]
+}

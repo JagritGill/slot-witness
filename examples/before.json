@@ -1,0 +1,9 @@
+{
+  "resources": [{"id": "arm", "capacity": 2}, {"id": "x86", "capacity": 2}],
+  "requests": [
+    {"id": "arm_unit", "options": ["arm"]},
+    {"id": "arm_api", "options": ["arm"]},
+    {"id": "arm_cli", "options": ["arm"]},
+    {"id": "x86_unit", "options": ["x86"]}
+  ]
+}
